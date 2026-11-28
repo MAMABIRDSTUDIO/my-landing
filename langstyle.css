@@ -63,33 +63,45 @@ h1{
     font-weight: 400;
 }
 
-.cards{
-    max-width: 1216px;
-    margin: 0 auto;
-    padding: 80px, 24px;
+.cards {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 200px));
-    justify-content: center;
-    gap: clamp(16px, 4.45vw, 64px);
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 10px 10px;
     background: var(--panel);
+    align-items: start;
+    
 }
 
-.card{
-    text-align: center;
-    border: 1px solid rgb(248, 246, 246);
+.card {
     background: var(--card);
-    padding: 20px, 6px, 26px;
+    border: 1px solid rgb(248, 246, 246);
+    padding: 40px 10px;
+    width: 101%;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    height: 100%;
+    min-height: 100px;
+    
+    
 
 }
 
-.picture{
+.picture {
     display: block;
-    height: auto;
+    width: 100%;
+    max-width: 138px;
+    height: 126px;
     object-fit: cover;
     width: min(138px, 100%);
     aspect-ratio: 138 / 126;
     background: black;
-    margin: auto;
+    margin: 0 auto 15px auto;
 }
 
 .card h2{
@@ -101,7 +113,7 @@ h1{
     
 }
 
-.card p{
+.card p {
     margin: 0;
     font-size: 18px;
     line-height: 1.22;
